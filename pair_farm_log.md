@@ -11,3 +11,4 @@ coauthor partner: semantic-release[bot]
 pair session 6 2026-12-09T11:51:03.4103129+05:30
 coauthor partner: allcontributors[bot]
 pair session 7 2026-12-09T11:51:25.1155178+05:30
+coauthor partner: codecov[bot]
